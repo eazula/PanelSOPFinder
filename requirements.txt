@@ -1,0 +1,6 @@
+docling
+sentence-transformers
+rank-bm25
+chromadb
+xlrd
+openpyxl
